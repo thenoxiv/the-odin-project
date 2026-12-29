@@ -4,6 +4,8 @@ ul {
     margin: 0;
     padding: 0;
     gap: 20px;
+    font-size: 20px;
+
 }
 
 a:hover{
@@ -11,18 +13,21 @@ a:hover{
 }
 body{
     margin: 0;
-    color:aliceblue;
+    font-family: "michroma";
 
 }
 
+#navbar{
+    font-family: "press start 2p";
+}
 
 .section1 {
     display: flex;
     flex-direction: column;
     gap: 40px;
     padding: 24px 0 48px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     background-color: rgb(33, 169, 193);
+    color:aliceblue;
 }
 
 
@@ -34,6 +39,7 @@ body{
     justify-content: space-between;
     align-items: center;
     gap: 40px;
+    color:aliceblue;
 }
 .head{
      width: 100%;
@@ -43,6 +49,7 @@ body{
     justify-content: space-between;
     align-items: center;
     gap: 40px;
+    color:aliceblue;
 }
 input {
     padding: 10px 24px;
@@ -55,4 +62,22 @@ input {
 
 input:hover{
    background-color: blue;
+}
+
+.section2{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color:aliceblue;
+    padding: 20px;
+
+}
+
+.hobbies{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    
 }
