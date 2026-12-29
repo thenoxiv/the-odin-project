@@ -6,16 +6,26 @@ ul {
     gap: 20px;
 }
 
+a:hover{
+    color:fuchsia;
+}
+body{
+    margin: 0;
+    color:aliceblue;
+
+}
+
+
 .section1 {
     display: flex;
     flex-direction: column;
     gap: 40px;
     padding: 24px 0 48px;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    background-color: rgb(34, 218, 56);
+    background-color: rgb(33, 169, 193);
 }
 
-.head,
+
 .herosection {
     width: 100%;
     max-width: 1100px;
@@ -25,7 +35,15 @@ ul {
     align-items: center;
     gap: 40px;
 }
-
+.head{
+     width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
 input {
     padding: 10px 24px;
     border: none;
@@ -33,4 +51,8 @@ input {
     background-color: deeppink;
     color: azure;
     cursor: pointer;
+}
+
+input:hover{
+   background-color: blue;
 }
