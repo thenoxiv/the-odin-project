@@ -58,10 +58,11 @@ input {
     background-color: deeppink;
     color: azure;
     cursor: pointer;
+    font-family: "press start 2p";
 }
 
 input:hover{
-   background-color: blue;
+   background-color: rgb(7, 69, 176);
 }
 
 .section2{
@@ -90,8 +91,41 @@ input:hover{
 .section3{
     text-align: center;
     padding: 40px;
-    background-color: gray;
-font-family: "Petit Formal Script", cursive;
+    background-color: rgb(218, 61, 152);
+font-family: "Petit Formal Script", cursive,sans-serif;
     font-size: 30px;
+    color: azure;
+    font-weight: 500;
 }
 
+button{
+    border-radius: 20px;
+    padding: 10px;
+    margin: 25px;
+    background-color: rgb(7, 132, 177);
+    color: azure;
+    font-family: "press start 2p";
+}
+
+.section4{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    gap:20px;
+    font-size:20px;
+    color: aliceblue;
+    
+}
+
+button:hover{
+    background-color: deeppink;
+}
+
+.contentofs4{
+    display: flex;
+    background-color: blue;
+    padding: 20px;
+    margin-bottom: 50px;
+    
+
+}
