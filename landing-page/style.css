@@ -10,6 +10,12 @@ ul {
 
 a:hover{
     color:fuchsia;
+
+}
+
+a{
+    text-decoration: none;
+    color: aliceblue;
 }
 body{
     margin: 0;
@@ -127,5 +133,14 @@ button:hover{
     padding: 20px;
     margin-bottom: 50px;
     
+
+}
+
+.section5{
+    text-align: center;
+    background-color: darkblue;
+    margin-top: 20px;
+    padding: 40px;
+    color:azure;
 
 }
