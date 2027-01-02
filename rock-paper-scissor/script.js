@@ -41,7 +41,9 @@ let computerScore = 0;
 
 function playRound(humanC,ComputerC) {
 
-    if(humanC === "rock" && ComputerC === "paper" || humanC === "paper" && ComputerC === "scissor" || humanC === "scissor" && ComputerC === "rock"){
+    if(humanC === "rock" && ComputerC === "paper" ||
+         humanC === "paper" && ComputerC === "scissor" ||
+          humanC === "scissor" && ComputerC === "rock"){
         console.log(`You chose ${humanC} and Computer chose ${ComputerC}`);
         computerScore+=1;
         console.log("Computer Wins the round!!");
